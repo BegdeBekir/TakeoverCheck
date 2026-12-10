@@ -4,6 +4,10 @@
 
 **Finds the DNS records that point to something anyone can claim — and proves it with the provider's own "not found" page or an NXDOMAIN — without claiming anything.**
 
+![TakeoverCheck — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 A subdomain takeover happens when DNS still points to a resource that was deleted: an S3 bucket, a GitHub Pages site,
 an Azure app, a Heroku app, a whole delegated zone. Whoever re-creates the resource serves content on the
 organisation's name — with its cookies, its certificates and its users' trust. TakeoverCheck checks every name for:
