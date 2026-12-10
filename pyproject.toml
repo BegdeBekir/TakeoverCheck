@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "takeovercheck"
+version = "1.0.0"
+description = "Finds the DNS records that point to something anyone can claim — and proves it with the provider's own 'not found' page or an NXDOMAIN — without claiming anything."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "recon", "subdomain-takeover", "dns", "cloud", "bug-bounty"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/TakeoverCheck"
+Issues = "https://github.com/BegdeBekir/TakeoverCheck/issues"
+
+[project.scripts]
+takeovercheck = "takeovercheck.cli:main"
+
+[tool.setuptools]
+packages = ["takeovercheck"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
